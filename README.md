@@ -14,7 +14,7 @@ A full-stack Task Management application built with React.js and Node.js/Express
 | Auth       | JWT (JSON Web Tokens), bcryptjs     |
 | Styling    | Custom CSS with CSS Variables       |
 | Docs       | Swagger UI                          |
-| Testing    | Jest, Supertest                     |
+| Testing    | Jest                     |
 
 ---
 
@@ -208,7 +208,7 @@ npm test
 ## Assumptions
 
 1. Each user can only see and manage their own tasks (data isolation).
-2. JWT tokens expire after 7 days.
+2. JWT tokens expire after 2 days.
 3. Passwords are hashed with bcrypt (10 salt rounds).
 4. Task search uses MongoDB full-text index on title and description.
 5. The admin role exists in the schema for future role-based features but basic CRUD is user-scoped.
@@ -227,7 +227,3 @@ npm test
 - **Axios interceptors** — centralized auth token injection and 401 handling.
 
 ---
-
-## License
-
-MIT
