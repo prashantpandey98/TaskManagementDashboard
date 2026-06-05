@@ -16,8 +16,8 @@ export default function Navbar() {
     <AppBar position="sticky" color="default" elevation={1}>
       <Toolbar sx={{ justifyContent: 'space-between' }}>
         <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, cursor: 'pointer' }} onClick={() => navigate('/')}>
-          <CheckCircle color="primary" />
-          <Typography variant="h6" fontWeight={700} color="primary">TaskFlow</Typography>
+          <CheckCircle sx={{color: dark ? '#fff' : '#4f46e5'}} />
+          <Typography variant="h6" fontWeight={700} sx={{color: dark ? '#fff' : '#4f46e5'}}>TaskFlow</Typography>
         </Box>
         <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
           <IconButton onClick={toggle} size="small">
@@ -28,7 +28,14 @@ export default function Navbar() {
               <Typography variant="body2" color="text.secondary" sx={{ display: { xs: 'none', sm: 'block' } }}>
                 {user.name}
               </Typography>
-              <Button variant="outlined" size="small" onClick={handleLogout}>{COMMON.LOGOUT}</Button>
+              <Button
+                variant="contained"
+                size="small"
+                onClick={handleLogout}
+                sx={{ color: '#fff', borderColor: dark ? '#fff' : '#4f46e5' }}
+              >
+                {COMMON.LOGOUT}
+              </Button>
             </>
           )}
         </Box>
